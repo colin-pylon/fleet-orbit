@@ -1,5 +1,5 @@
 pkgname=fleet-orbit
-pkgver=1.63.0
+pkgver=1.64.0
 pkgrel=1
 pkgdesc='Eases the deployment of osquery connected with a Fleet server.'
 arch=(x86_64)
@@ -13,12 +13,12 @@ makedepends=(go)
 backup=(etc/default/fleet-orbit)
 optdepends=()
 source=(
-  'https://github.com/fleetdm/fleet/archive/refs/tags/orbit-v1.63.0.tar.gz'
+  "https://github.com/fleetdm/fleet/archive/refs/tags/orbit-v$pkgver.tar.gz"
   'fleet-orbit-cleanup.hook'
   'fleet-orbit-config'
   'fleet-orbit.service'
 )
-sha512sums=('381eb6067c360668fb515fd43be85f756204254303cad201b4edf1751c6a25c2293744ceed1e3aa0d0c4d0a45e5c82e8fe021e3309ba51b3a17f6046586f09fa'
+sha512sums=('637f711c6803443e1f226032ebae12d2aa5b0f2f262e454dd727dcb135866c42f9c26ec398bbb0c0b3adc14571c30c99f1c4f42eac34dcf4267e1126464cf77b'
             'c4d4fdf980a891f5e56ca82173c57b60d0e157ef4af769fc5d9ecd7b9c70124402d694f35d48101e6633d0134ade9ab33cff3c129e2f603a6b7df1ee560eab5a'
             'deb799e212350ef17a4c5892bb6df5549e96b14d17fc06d5720f5aef1417b76629c24b9c93dc6b224bf44206a146b6feb34033c00f3d75e468c78ac5887bddad'
             '2641771325c80eb501739e2554b924974e030bfc91a708888786ab32fc37c9debee694dbf99755f18f135641fe72a0f4506c424f8b5ba7abd9369860e9157dc8')
